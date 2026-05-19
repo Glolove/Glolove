@@ -4,12 +4,19 @@ I'm a detail-oriented QA Tester with hands-on experience in functional testing, 
 I'm currently open to remote Manual QA roles and freelance testing projects.
 
  # Tools & Skills
-CategoryTools / SkillsTest ManagementTestRail — writing and executing structured test casesBug TrackingJira — full defect lifecycle managementAPI TestingPostman — GET, POST, PUT, DELETE, response validationMobile TestingBrowserStack — cross-device and cross-browser testingMethodologiesSTLC, SDLC, Agile basics, Functional, Regression, Smoke, Exploratory, Boundary, Negative TestingDocumentationTest Plans · Test Cases · Bug Reports · Test Summary ReportsOtherGitHub · Google Sheets · Browser DevTools · Notion
+### CategoryTools / Skills
+Test Management: TestRail — writing and executing structured test cases.
+Bug Tracking: Jira — full defect lifecycle management
+API Testing: Postman — GET, POST, PUT, DELETE, response validation
+Mobile Testing: BrowserStack — cross-device and cross-browser 
+Testing Methodologies: STLC, SDLC, Agile basics, Functional, Regression, Smoke, Exploratory, Boundary, Negative Testing.
+Documentation: Test Plans · Test Cases · Bug Reports · Test Summary ReportsOtherGitHub · Google Sheets · Browser DevTools · Notion
 
 # Portfolio Projects
 ## DemoBlaze — E-Commerce Web Application
 View Full Project →
-DocumentDescriptionTest PlanScope, objectives, environment, risks, scheduleTest Cases23 test cases across 6 modulesBug Report4 defects with severity, priority, and reproduction stepsTest SummaryMetrics, findings, and recommendations
+Document Description Test PlanScope, objectives, environment, risks, schedule Test Cases23 test cases across 6 modules Bug Report. 4 defects with severity, priority, and reproduction.
+steps Test Summary Metrics, findings, and recommendations
 Result: 74% pass rate · 4 bugs identified · 2 high-severity defects documented
 
  # SauceDemo — Web Application (In Progress)
@@ -26,7 +33,7 @@ Testing multiple user types (standard, locked-out, problem user, performance use
 
 
 # Let's Connect
-Email Address: gloryoyinborode#@gmail.com
+Email Address: gloryoyinborode@gmail.com
 Linkedin: https://www.linkedin.com/in/glory-oyinborode
 
 Location: Nigeria · Open to Remote Opportunities Worldwide
